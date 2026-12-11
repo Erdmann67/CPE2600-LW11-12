@@ -1,4 +1,5 @@
 # CPE2600-LW11
+WHEN READING THIS FILE USE RAW OPTION
 **Program instructions**
 $ make
 $ ./mandelmovie -p (integer of child processes)
